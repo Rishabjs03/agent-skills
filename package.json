@@ -1,5 +1,5 @@
 {
-  "name": "@anthropic-agents/agent-skills",
+  "name": "@rishabjs03/agent-skills",
   "version": "1.0.0",
   "description": "A skill system for AI agents — define reusable, parameterized prompt-based capabilities loaded from SKILL.md files.",
   "type": "module",

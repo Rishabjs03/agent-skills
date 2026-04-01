@@ -1,4 +1,4 @@
-# @anthropic-agents/agent-skills
+# @rishabjs03/agent-skills
 
 > A skill system for AI agents — define reusable capabilities via SKILL.md files.
 
@@ -16,7 +16,7 @@ Extracted from a production AI coding agent. Skills let you extend agent capabil
 ## Install
 
 ```bash
-npm install @anthropic-agents/agent-skills
+npm install @rishabjs03/agent-skills
 ```
 
 ## Quick Start
@@ -54,7 +54,7 @@ Rules:
 ### 3. Load and use skills
 
 ```typescript
-import { SkillRegistry } from '@anthropic-agents/agent-skills';
+import { SkillRegistry } from '@rishabjs03/agent-skills';
 
 const registry = new SkillRegistry();
 await registry.loadFromDirectory('.agent/skills');

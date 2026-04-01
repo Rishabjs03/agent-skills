@@ -1,5 +1,5 @@
 /**
- * @anthropic-agents/agent-skills
+ * @rishabjs03/agent-skills
  *
  * A skill system for AI agents.
  * Define reusable, parameterized prompt-based capabilities loaded from
