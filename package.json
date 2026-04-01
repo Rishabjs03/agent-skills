@@ -1,0 +1,13 @@
+{
+  "name": "@anthropic-agents/agent-skills",
+  "version": "1.0.0",
+  "description": "A skill system for AI agents — define reusable, parameterized prompt-based capabilities loaded from SKILL.md files.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "import": "./dist/index.js", "types": "./dist/index.d.ts" } },
+  "scripts": { "build": "tsc", "dev": "tsc --watch" },
+  "keywords": ["ai", "agent", "skills", "prompts", "capabilities", "llm", "reusable"],
+  "license": "MIT",
+  "devDependencies": { "typescript": "^5.4.0" }
+}
